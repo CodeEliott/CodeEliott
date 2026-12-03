@@ -11,9 +11,9 @@
 <p align="center"><sub>Above: <a href="https://lsffacile.com">LSFFacile</a>, the app that corrects your French Sign Language through your webcam.</sub></p>
 
 <p align="center">
-  <a href="https://eliott.website"><b>Portfolio</b></a> ·
-  <a href="https://www.linkedin.com/in/eliottmontagnon"><b>LinkedIn</b></a> ·
-  <a href="https://huggingface.co/CodeEliott"><b>Hugging Face</b></a>
+  <a href="https://eliott.website"><img src="assets/badge-portfolio.svg" alt="Portfolio" height="30"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/eliottmontagnon"><img src="assets/badge-linkedin.svg" alt="LinkedIn" height="30"></a>&nbsp;
+  <a href="https://huggingface.co/CodeEliott"><img src="assets/badge-huggingface.svg" alt="Hugging Face" height="30"></a>
 </p>
 
 ---
