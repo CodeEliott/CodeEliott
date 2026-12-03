@@ -1,12 +1,22 @@
-## Hi, I'm Eliott 👋
+<h1 align="center">Hi, I'm Eliott 👋</h1>
 
-AI & Data Science student at **CentraleSupélec**. I build AI tools and ship them.
+<p align="center"><b>I build AI tools and ship them.</b></p>
 
-🌐 **Portfolio:** [eliott.website](https://eliott.website)<br>
-💼 **LinkedIn:** [in/eliottmontagnon](https://www.linkedin.com/in/eliottmontagnon)<br>
-🤗 **Hugging Face:** [CodeEliott](https://huggingface.co/CodeEliott)
+<p align="center">AI & Data Science student at CentraleSupélec · looking for a summer 2027 internship</p>
 
-📌 Looking for a **summer 2027 internship**.
+<p align="center">
+  <a href="https://lsffacile.com"><img src="assets/lsffacile.jpg" alt="The LSFFacile app on a phone, open on its alphabet lesson path, among clay hand characters in a park" width="100%"></a>
+</p>
+
+<p align="center"><sub>Above: <a href="https://lsffacile.com">LSFFacile</a>, the app that corrects your French Sign Language through your webcam.</sub></p>
+
+<p align="center">
+  <a href="https://eliott.website"><b>Portfolio</b></a> ·
+  <a href="https://www.linkedin.com/in/eliottmontagnon"><b>LinkedIn</b></a> ·
+  <a href="https://huggingface.co/CodeEliott"><b>Hugging Face</b></a>
+</p>
+
+---
 
 ### Projects
 
