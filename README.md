@@ -5,7 +5,7 @@
 <p align="center">AI & Data Science student at CentraleSupélec · looking for a summer 2027 internship</p>
 
 <p align="center">
-  <a href="https://lsffacile.com"><img src="assets/lsffacile.jpg" alt="The LSFFacile app on a phone, open on its alphabet lesson path, among clay hand characters in a park" width="100%"></a>
+  <a href="https://lsffacile.com"><img src="assets/lsffacile.webp" alt="The LSFFacile app on a phone, open on its alphabet lesson path, among clay hand characters in a park" width="100%"></a>
 </p>
 
 <p align="center"><sub>Above: <a href="https://lsffacile.com">LSFFacile</a>, the app that corrects your French Sign Language through your webcam.</sub></p>
